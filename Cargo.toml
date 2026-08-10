@@ -1,0 +1,9 @@
+[package]
+name = "eip55-checksum"
+version = "0.1.0"
+edition = "2021"
+authors = ["penq2c2"]
+description = "EIP-55 checksum casing for Ethereum addresses"
+license = "MIT"
+
+[dependencies]
